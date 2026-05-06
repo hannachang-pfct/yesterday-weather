@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(open:*)",
+      "WebFetch(domain:localhost)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(python3 -c \"from PIL import Image; print\\('pillow ok'\\)\")",
+      "Bash(sips -s format png -z 512 512 icon.svg --out icon-512.png)",
+      "Bash(sips -s format png -z 192 192 icon.svg --out icon-192.png)",
+      "Bash(ls:*)",
+      "Bash(npx vite:*)",
+      "Bash(curl -s http://localhost:4173/manifest.json)",
+      "Bash(curl -sI http://localhost:4173/sw.js)",
+      "Bash(curl -s \"https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&daily=windspeed_10m_max,apparent_temperature_max,apparent_temperature_min&past_days=7&forecast_days=7&timezone=auto\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}
